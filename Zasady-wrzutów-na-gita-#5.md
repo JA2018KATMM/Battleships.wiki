@@ -8,3 +8,6 @@
 * Migawki spłaszczamy zależnie od wielkości funkcjonalności, od jednej do pięciu migawek w przypadku bardziej złożonego problemu, którego poszczególne rozwiązania należy umieścić, w miarę możliwości, w osobnych migawkach.
 * Scalone gałęzie usuwamy.
 * Scalanie mastera tylko i wyłącznie przez "prośbę o połączenie", dodatkowo wymaga recenzji jednej osoby spoza zespołu.
+
+Poniżej link do skryptu pre-commit, który należy umieścić w katalogu .git/hooks/ w katalogu projektu.
+https://git.epam.com/Konrad_Kusiak/Scripts/blob/master/hooks-scripts/pre-commit
