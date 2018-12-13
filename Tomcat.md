@@ -15,6 +15,6 @@ Tomcat jako kontener aplikacji jest SERWEREM, który umożliwia uruchamianie apl
 * Tomcat używa **portu 8080** do akceptowania konwencjonalnych żądań
 * aby móc korzystać z aplikacji internetowej (tzw. menedżera) dostarczanej z Tomcat, dodano login do naszego serwera Tomcat w pliku tomcat-users.xml:
 `<user username="..." password="..." roles="manager-gui,admin-gui"/>`
-* Domyślnie nowsze wersje Tomcat ograniczają dostęp do aplikacji Manager i Host Manager do połączeń pochodzących z samego serwera. Aby zmienić ograniczenia adresów IP zedytowano odpowiednie pliki context.xml.
+* Domyślnie nowsze wersje Tomcat ograniczają dostęp do aplikacji Manager i Host Manager do połączeń pochodzących z samego serwera. Aby zmienić ograniczenia adresów IP zedytowano odpowiednie pliki (patrz zakomentowana część znacznika Context) context.xml.
 `/opt/tomcat/webapps/manager/META-INF/context.xml`
 `/opt/tomcat/webapps/host-manager/META-INF/context.xml`
