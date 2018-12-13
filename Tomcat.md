@@ -9,4 +9,4 @@ Tomcat jako kontener aplikacji jest SERWEREM, który umożliwia uruchamianie apl
 **3. Szczegóły konfiguracji**
 
 * w projekcie używamy wersji Apache Tomcat/9.0.13
-* na serwerze produkcyjnym Tomcat zainstalowany jest na ścieżce: /opt/tomcat
+* na serwerze produkcyjnym Tomcat zainstalowany jest na ścieżce: > /opt/tomcat
