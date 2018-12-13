@@ -13,7 +13,11 @@ Tomcat jako kontener aplikacji jest SERWEREM, który umożliwia uruchamianie apl
 * `/logs` - pliki dziennika są tutaj domyślnie
 * `/webapps` - tutaj właśnie pojawiają się aplikacje internetowe
 
-**4. Szczegóły konfiguracji**
+**4. Kluczowa terminologia**
+
+**Kontekst** (ang. Context) - w pigułce kontekst to web'owa aplikacja.
+
+**5. Szczegóły konfiguracji**
 
 * w projekcie używamy wersji Apache Tomcat/9.0.13
 * na VPSie (Virtual Personal Server) Tomcat zainstalowany jest na ścieżce: `/opt/tomcat`
