@@ -1,19 +1,30 @@
-## Zależności (_ang. dependencies_)
+# Zależności (_ang. dependencies_)
 
 ### javafx-fxml
 Zależność jest niezbędna w przypadku, gdy aplikacja tworzy graficzny interfejs użytkownika (GUI) korzystając z JavaFX. Bez tej zależności przy budowaniu projektu Maven nie potrafi odnaleźć i odczytać plików powiązanych z JavaFX.
 
-## Wtyczki (_ang. plugins_)
+### testng
 
-### maven-shade-plugin
-Pozwala na wygenerowanie über-jara. Jest to archiwum języka Java specjalnego typu - zawiera pakiety projektu i zależności, dzięki czemu można go samodzielnie odpalić na każdym komputerze z wirtualną maszyną Javy. Wygenerowany plik wykonywalny ma rozszerzenie .jar, a uruchomienie następuje poprzez komendę java -jar nazwaPliku.jar lub poprzez dwukrotne kliknięcie myszką na ikonę pliku. 
+### test-data-supplier
+
+# Wtyczki (_ang. plugins_)
+
+### maven-checkstyle-plugin
+
+### jacoco-maven-plugin
+
+### maven-enforcer-plugin
 
 ### maven-compiler-plugin
 Wtyczka odpowiadająca za kompilację kodu. Urachamiana jest przez Maven w trakcie budowania projektu niezależnie od tego, czy zostanie dodana do poma, czy nie. Dodanie tej wtyczki do poma ma sens, gdy potrzebna jest zmiana:
 * kompilatora kodu - domyślnie używany jest javax.tools.JavaCompiler
 * wersji JDK (_Java Development Kit_) źródła (_ang. source_) lub celu (_ang. target_) - domyślna wersja to JDK 1.6
 
-## Moduły (_ang. modules_)
+### maven-shade-plugin
+Pozwala na wygenerowanie über-jara. Jest to archiwum języka Java specjalnego typu - zawiera pakiety projektu i zależności, dzięki czemu można go samodzielnie odpalić na każdym komputerze z wirtualną maszyną Javy. Wygenerowany plik wykonywalny ma rozszerzenie .jar, a uruchomienie następuje poprzez komendę java -jar nazwaPliku.jar lub poprzez dwukrotne kliknięcie myszką na ikonę pliku. 
+
+
+# Moduły (_ang. modules_)
 
 Scalenie dużego projektu składającego się z kilku odrębnych części możliwe jest przy użyciu modułów Mavenowych. W przypadku Statków strona serwerowa i kliencka to dwie części aplikacji, które wymagają połączenia. Moduł określa miejsce w hierarchii projektu. Hierarchię można podzielić na następujące poziomy:
 * **rodzic**
