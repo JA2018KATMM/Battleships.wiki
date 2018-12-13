@@ -13,9 +13,38 @@ Owijka na obiekt pakietu TestNG - Data Provider. Ułatwia dostarczenie danych te
 
 ### maven-checkstyle-plugin
 
+//TO DO
+
 ### jacoco-maven-plugin
 
+//TO DO
+
 ### maven-enforcer-plugin
+Zapewnia kontrolę nad wersjami używanego oprogramowania - wtyczek, Mavena czy JDK. W ciele wtyczki definiowana jest minimalna wersja danego oprogramowania, np. 
+
+               <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-enforcer-plugin</artifactId>
+                <version>${version.plugin.maven.enforcer}</version>
+                <executions>
+                    <execution>
+                        <id>enforce-maven</id>
+                        <goals>
+                            <goal>enforce</goal>
+                        </goals>
+                        <configuration>
+                            <rules>
+                                <requireMavenVersion>
+                                    <version>${version.maven}</version>
+                                </requireMavenVersion>
+                            </rules>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+
+Przykład użycia enforcera do kontroli wersji mavenowych wtyczek pokazany jest [tutaj](https://maven.apache.org/enforcer/enforcer-rules/requirePluginVersions.html).        
+Jeśli wersja użyta w projekcie jest niższa niż wymagana, budowanie projektu nie kończy się sukcesem i informacja o naturze błędu wyświetlana jest użytkownikowi.
 
 ### maven-compiler-plugin
 Wtyczka odpowiadająca za kompilację kodu. Urachamiana jest przez Maven w trakcie budowania projektu niezależnie od tego, czy zostanie dodana do poma, czy nie. Dodanie tej wtyczki do poma ma sens, gdy potrzebna jest zmiana:
