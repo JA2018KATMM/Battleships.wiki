@@ -7,7 +7,7 @@ Niezbędna w przypadku, gdy aplikacja tworzy graficzny interfejs użytkownika (G
 Framework do pisania testów kodu napisanego w Javie. Dołączenie tej zależności do poma umożliwia korzystanie z TestNG bez konieczności pobierania pliku jar z tym frameworkiem.
 
 ### test-data-supplier
-Owijka na obiekt pakietu TestNG - Data Provider. Ułatwia dostarczenie danych testowych do testów kodu. Umożliwia korzystanie ze strumienii i zaawansowanych kolekcji jak mapy do manipulowania danymi.
+Owijka na obiekt pakietu TestNG - Data Provider. Ułatwia dostarczenie danych testowych do testów kodu. Umożliwia korzystanie ze strumieni i zaawansowanych kolekcji jak mapy do manipulowania danymi.
 
 # Wtyczki (_ang. plugins_)
 
@@ -47,7 +47,7 @@ Przykład użycia enforcera do kontroli wersji mavenowych wtyczek pokazany jest 
 Jeśli wersja użyta w projekcie jest niższa niż wymagana, budowanie projektu nie kończy się sukcesem i informacja o naturze błędu wyświetlana jest użytkownikowi.
 
 ### maven-compiler-plugin
-Wtyczka odpowiadająca za kompilację kodu. Urachamiana jest przez Maven w trakcie budowania projektu niezależnie od tego, czy zostanie dodana do poma, czy nie. Dodanie tej wtyczki do poma ma sens, gdy potrzebna jest zmiana:
+Wtyczka odpowiadająca za kompilację kodu. Uruchamiana jest przez Maven w trakcie budowania projektu niezależnie od tego, czy zostanie dodana do poma, czy nie. Dodanie tej wtyczki do poma ma sens, gdy potrzebna jest zmiana:
 * kompilatora kodu - domyślnie używany jest javax.tools.JavaCompiler
 * wersji JDK (_Java Development Kit_) źródła (_ang. source_) lub celu (_ang. target_) - domyślna wersja to JDK 1.6
 
