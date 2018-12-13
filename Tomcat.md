@@ -12,5 +12,8 @@ Tomcat jako kontener aplikacji jest SERWEREM, który umożliwia uruchamianie apl
 * na serwerze produkcyjnym Tomcat zainstalowany jest na ścieżce: `/opt/tomcat`
 * ze względów bezpieczeństwa Tomcat powinien być uruchamiany przez użytkownika nieuprzywilejowanego (tzn. nie root) zatem użytkownik > tomcat jest członkiem grupy tomcat z katalogiem głównym `/opt/tomcat` i ma ustawioną powłokę `/bin/false`, aby nikt nie mógł się zalogować na to konto
 * uruchamiamy Tomcat jako usługę, dlatego utworzono plik `/etc/systemd/system/tomcat.service` w którym określamy związane z tym ustawienia
-* aby móc korzystać z aplikacji internetowej (tzw. menedżera) dostarczanej z Tomcat, dodlaiśmy login do naszego serwera Tomcat w pliku tomcat-users.xml:
+* aby móc korzystać z aplikacji internetowej (tzw. menedżera) dostarczanej z Tomcat, dodano login do naszego serwera Tomcat w pliku tomcat-users.xml:
 `<user username="..." password="..." roles="manager-gui,admin-gui"/>`
+* Domyślnie nowsze wersje Tomcat ograniczają dostęp do aplikacji Manager i Host Manager do połączeń pochodzących z samego serwera. Aby zmienić ograniczenia adresów IP zedytowano odpowiednie pliki context.xml.
+`/opt/tomcat/webapps/manager/META-INF/context.xml`
+`/opt/tomcat/webapps/host-manager/META-INF/context.xml`
