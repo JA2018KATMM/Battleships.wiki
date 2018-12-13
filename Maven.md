@@ -11,7 +11,7 @@ Pozwala na wygenerowanie über-jara. Jest to archiwum języka Java specjalnego t
 ### maven-compiler-plugin
 Wtyczka odpowiadająca za kompilację kodu. Urachamiana jest przez Maven w trakcie budowania projektu niezależnie od tego, czy zostanie dodana do poma, czy nie. Dodanie tej wtyczki do poma ma sens, gdy potrzebna jest zmiana:
 * kompilatora kodu - domyślnie używany jest javax.tools.JavaCompiler
-* wersji JDK źródła (_ang. source_) lub celu (_ang. target_) - domyślna wersja to JDK (_Java Development Kit_) 1.6
+* wersji JDK (_Java Development Kit_) źródła (_ang. source_) lub celu (_ang. target_) - domyślna wersja to JDK 1.6
 
 ## Moduły (_ang. modules_)
 
