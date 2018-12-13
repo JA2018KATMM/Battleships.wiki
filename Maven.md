@@ -52,7 +52,7 @@ Wtyczka odpowiadająca za kompilację kodu. Uruchamiana jest przez Maven w trakc
 * wersji JDK (_Java Development Kit_) źródła (_ang. source_) lub celu (_ang. target_) - domyślna wersja to JDK 1.6
 
 ### maven-shade-plugin
-Pozwala na wygenerowanie über-jara. Jest to archiwum języka Java specjalnego typu - zawiera pakiety projektu i zależności, dzięki czemu można go samodzielnie odpalić na każdym komputerze z wirtualną maszyną Javy. Wygenerowany plik wykonywalny ma rozszerzenie .jar, a uruchomienie następuje poprzez komendę java -jar nazwaPliku.jar lub poprzez dwukrotne kliknięcie myszką na ikonę pliku. 
+Pozwala na wygenerowanie über-jara (synonimy: fat jar, shadow jar).  Jest to archiwum języka Java specjalnego typu - zawiera pakiety projektu i zależności, dzięki czemu można go samodzielnie odpalić na każdym komputerze z wirtualną maszyną Javy. Wygenerowany plik wykonywalny ma rozszerzenie .jar, a uruchomienie następuje poprzez komendę java -jar nazwaPliku.jar lub poprzez dwukrotne kliknięcie myszką na ikonę pliku. 
 
 
 # Moduły (_ang. modules_)
