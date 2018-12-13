@@ -6,7 +6,13 @@ Apache Tomcat – kontener aplikacji webowych (ang. „web container”) rozwija
 
 Tomcat jako kontener aplikacji jest SERWEREM, który umożliwia uruchamianie aplikacji internetowych w technologiach Java Servlets i Java Server Pages (JSP).
 
-**3. Szczegóły konfiguracji**
+**3. **
+     / bin - Uruchomienie, zamknięcie i inne skrypty. Pliki * .sh (dla systemów uniksowych) są funkcjonalnymi duplikatami plików * .bat (dla systemów Windows). Ponieważ linia poleceń Win32 nie ma pewnej funkcjonalności, jest tutaj kilka dodatkowych plików.
+     / conf - Pliki konfiguracyjne i powiązane definicje DTD. Najważniejszym plikiem tutaj jest plik server.xml. Jest to główny plik konfiguracyjny dla kontenera.
+     / logs - Pliki dziennika są tutaj domyślnie.
+     / webapps - Tutaj właśnie pojawiają się twoje aplikacje internetowe.
+
+**4. Szczegóły konfiguracji**
 
 * w projekcie używamy wersji Apache Tomcat/9.0.13
 * na serwerze produkcyjnym Tomcat zainstalowany jest na ścieżce: `/opt/tomcat`
