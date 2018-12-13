@@ -1,11 +1,13 @@
 # Zależności (_ang. dependencies_)
 
 ### javafx-fxml
-Zależność jest niezbędna w przypadku, gdy aplikacja tworzy graficzny interfejs użytkownika (GUI) korzystając z JavaFX. Bez tej zależności przy budowaniu projektu Maven nie potrafi odnaleźć i odczytać plików powiązanych z JavaFX.
+Niezbędna w przypadku, gdy aplikacja tworzy graficzny interfejs użytkownika (GUI) korzystając z JavaFX. Bez tej zależności przy budowaniu projektu Maven nie potrafi odnaleźć i odczytać plików powiązanych z JavaFX.
 
 ### testng
+Framework do pisania testów kodu napisanego w Javie. Dołączenie tej zależności do poma umożliwia korzystanie z TestNG bez konieczności pobierania pliku jar z tym frameworkiem.
 
 ### test-data-supplier
+Owijka na obiekt pakietu TestNG - Data Provider. Ułatwia dostarczenie danych testowych do testów kodu. Umożliwia korzystanie ze strumienii i zaawansowanych kolekcji jak mapy do manipulowania danymi.
 
 # Wtyczki (_ang. plugins_)
 
