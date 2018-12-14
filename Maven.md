@@ -60,8 +60,8 @@ Pozwala na wygenerowanie über-jara (synonimy: fat jar, shadow jar).  Jest to ar
 Scalenie dużego projektu składającego się z kilku odrębnych części możliwe jest przy użyciu modułów Mavenowych. W przypadku Statków strona serwerowa i kliencka to dwie części aplikacji, które wymagają połączenia. Moduł określa miejsce w hierarchii projektu. Hierarchię można podzielić na następujące poziomy:
 * **rodzic**
 
-definiuje swoje podmoduły w sekcji \<modules>\</modules> rozróżniając je za pomocą artifactID.      
-Konieczne jest zdefiniowanie opakowania (_ang. packaging_) rodzica jako \<packaging>pom\</packaging>.    
+definiuje swoje podmoduły w sekcji \<modules>\</modules> rozróżniając je za pomocą artifactID.
+Domyślnym opakowaniem w Mavenie jest jar, dlatego konieczne jest zdefiniowanie opakowania (_ang. packaging_) rodzica jako \<packaging>pom\</packaging>. Oznacza to, że dany moduł będzie jedynie kontenerem submodułów i nie zostanie spakowany do jar'a.  
 Wycinek poma (_project object model_) rodzica z projektu Statki:        
 
     <groupId>academy.konrad.group</groupId>
