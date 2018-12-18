@@ -15,6 +15,14 @@ Owijka na obiekt pakietu TestNG - Data Provider. Ułatwia dostarczenie danych te
 
 //TO DO
 
+### maven-pmd-plugin
+
+//TO DO
+
+### spotbugs-maven-plugin
+
+//TO DO
+
 ### jacoco-maven-plugin
 
 //TO DO
