@@ -49,6 +49,18 @@ Wtyczka odpowiadająca za kompilację kodu. Uruchamiana jest przez Maven w trakc
 ### maven-shade-plugin
 Pozwala na wygenerowanie über-jara (synonimy: fat jar, shadow jar).  Jest to archiwum języka Java specjalnego typu - zawiera pakiety projektu i zależności, dzięki czemu można go samodzielnie odpalić na każdym komputerze z wirtualną maszyną Javy. Wygenerowany plik wykonywalny ma rozszerzenie .jar, a uruchomienie następuje poprzez komendę java -jar nazwaPliku.jar lub poprzez dwukrotne kliknięcie myszką na ikonę pliku. 
 
+## statyczna analiza kodu     
+metoda odrobaczania (ang. *debugging*) poprzez automatyczne sprawdzanie kodu źródłowego lub kodu skompilowanego zanim program zostanie uruchomiony.
+### maven-checkstyle-plugin
+narzędzie do statycznej analizy kodu źródłowego pod kątem zgodności kodu z konwencją. W przypadku naszego projektu korzystamy z konwencji z googlowskej. Nie znajduje robaków, tylko naruszenia używanej konwencji, np.:
+* brakujący/niepoprawny javadoc
+* ilość spacji
+* umiejscowienie nawiasów okrągłych/kwadratowych
+* długość linii
+* konwencje dotyczące nazewnictwa
+
+### spotbugs-maven-plugin
+Spadkobierca FindBugs. Główny powód zmiany nazwy projektu: marka FindBugs należała do uniwersytetu w Maryland, który sprawował też nad nim pieczę. Spotbugs jest rozwijany przez społeczność jako niezależne oprogramowanie, rozwój FindBugs został zarzucony dwa lata temu. Narzędzie do statycznej analizy kodu bajtowego pod kątem potencjalnych problemów, możliwych robaków(ang. *bugs*), nieużywanego, nieoptymalnego lub zduplikowanego kodu, zbyt skomplikowanych wyrażeń. 
 
 # Moduły (_ang. modules_)
 
@@ -80,16 +92,3 @@ Wycinek poma podmodułu z projektu Statki:
     </parent>
     <artifactId>client</artifactId>
 </project>
-
-## statyczna analiza kodu     
-metoda odrobaczania (ang. *debugging*) poprzez automatyczne sprawdzanie kodu źródłowego lub kodu skompilowanego zanim program zostanie uruchomiony.
-### maven-checkstyle-plugin
-narzędzie do statycznej analizy kodu źródłowego pod kątem zgodności kodu z konwencją. W przypadku naszego projektu korzystamy z konwencji z googlowskej. Nie znajduje robaków, tylko naruszenia używanej konwencji, np.:
-* brakujący/niepoprawny javadoc
-* ilość spacji
-* umiejscowienie nawiasów okrągłych/kwadratowych
-* długość linii
-* konwencje dotyczące nazewnictwa
-
-### spotbugs-maven-plugin
-Spadkobierca FindBugs. Główny powód zmiany nazwy projektu: marka FindBugs należała do uniwersytetu w Maryland, który sprawował też nad nim pieczę. Spotbugs jest rozwijany przez społeczność jako niezależne oprogramowanie, rozwój FindBugs został zarzucony dwa lata temu. Narzędzie do statycznej analizy kodu bajtowego pod kątem potencjalnych problemów, możliwych robaków(ang. *bugs*), nieużywanego, nieoptymalnego lub zduplikowanego kodu, zbyt skomplikowanych wyrażeń. 
