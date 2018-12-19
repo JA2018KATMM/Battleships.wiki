@@ -15,7 +15,8 @@ Owijka na obiekt pakietu TestNG - Data Provider. Ułatwia dostarczenie danych te
 
 //TO DO
 
-## statyczna analiza kodu - metoda odrobaczania (ang. *debugging*) poprzez automatyczne sprawdzanie kodu źródłowego lub kodu skompilowanego zanim program zostanie uruchomiony.
+## statyczna analiza kodu     
+metoda odrobaczania (ang. *debugging*) poprzez automatyczne sprawdzanie kodu źródłowego lub kodu skompilowanego zanim program zostanie uruchomiony.
 ### maven-checkstyle-plugin
 narzędzie do statycznej analizy kodu źródłowego pod kątem zgodności kodu z konwencją. W przypadku naszego projektu korzystamy z konwencji z googlowskej. Nie znajduje robaków, tylko naruszenia używanej konwencji, np.:
 * brakujący/niepoprawny javadoc
@@ -25,8 +26,7 @@ narzędzie do statycznej analizy kodu źródłowego pod kątem zgodności kodu z
 * konwencje dotyczące nazewnictwa
 
 ### spotbugs-maven-plugin
-
-//TODO
+Spadkobierca FindBugs. Narzędzie do statycznej analizy kodu bajtowego pod kątem potencjalnych problemów, możliwych robaków(ang. *bugs*), nieużywanego, nieoptymalnego lub zduplikowanegokodu, zbyt skomplikowanych wyrażeń. Spadkobierca FindBugs. 
 
 ### maven-enforcer-plugin
 Zapewnia kontrolę nad wersjami używanego oprogramowania - wtyczek, Mavena czy JDK. W ciele wtyczki definiowana jest minimalna wersja danego oprogramowania, np. 
