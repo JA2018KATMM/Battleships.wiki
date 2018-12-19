@@ -12,8 +12,7 @@ Owijka na obiekt pakietu TestNG - Data Provider. Ułatwia dostarczenie danych te
 # Wtyczki (_ang. plugins_)
 
 ### jacoco-maven-plugin
-
-//TO DO
+Wtyczka umożliwiająca analizę kodu pod względem stopnia pokrycia testami automatycznymi. Cel, który używamy w projekcie to check. Sprawdza, czy pokrycie kodu testami jest większe niż założona minimalna wartość (ang. *minimum coveredratio*). Jacoco pozwala na określenie pakietów, które mają być wykluczone z analizy (ang. *exclude*).
 
 ## statyczna analiza kodu     
 metoda odrobaczania (ang. *debugging*) poprzez automatyczne sprawdzanie kodu źródłowego lub kodu skompilowanego zanim program zostanie uruchomiony.
@@ -26,7 +25,7 @@ narzędzie do statycznej analizy kodu źródłowego pod kątem zgodności kodu z
 * konwencje dotyczące nazewnictwa
 
 ### spotbugs-maven-plugin
-Spadkobierca FindBugs. Narzędzie do statycznej analizy kodu bajtowego pod kątem potencjalnych problemów, możliwych robaków(ang. *bugs*), nieużywanego, nieoptymalnego lub zduplikowanegokodu, zbyt skomplikowanych wyrażeń. Spadkobierca FindBugs. 
+Spadkobierca FindBugs. Główny powód zmiany nazwy projektu: marka FindBugs należała do uniwersytetu w Maryland, który sprawował też nad nim pieczę. Spotbugs jest rozwijany przez społeczność jako niezależne oprogramowanie, rozwój FindBugs został zarzucony dwa lata temu. Narzędzie do statycznej analizy kodu bajtowego pod kątem potencjalnych problemów, możliwych robaków(ang. *bugs*), nieużywanego, nieoptymalnego lub zduplikowanego kodu, zbyt skomplikowanych wyrażeń. 
 
 ### maven-enforcer-plugin
 Zapewnia kontrolę nad wersjami używanego oprogramowania - wtyczek, Mavena czy JDK. W ciele wtyczki definiowana jest minimalna wersja danego oprogramowania, np. 
