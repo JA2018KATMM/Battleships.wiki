@@ -11,21 +11,22 @@ Owijka na obiekt pakietu TestNG - Data Provider. Ułatwia dostarczenie danych te
 
 # Wtyczki (_ang. plugins_)
 
-### maven-checkstyle-plugin
-
-//TO DO
-
-### maven-pmd-plugin
-
-//TO DO
-
-### spotbugs-maven-plugin
-
-//TO DO
-
 ### jacoco-maven-plugin
 
 //TO DO
+
+## statyczna analiza kodu - metoda odrobaczania (ang. *debugging*) poprzez automatyczne sprawdzanie kodu źródłowego lub kodu skompilowanego zanim program zostanie uruchomiony.
+### maven-checkstyle-plugin
+narzędzie do statycznej analizy kodu źródłowego pod kątem zgodności kodu z konwencją. W przypadku naszego projektu korzystamy z konwencji z googlowskej. Nie znajduje robaków, tylko naruszenia używanej konwencji, np.:
+* brakujący/niepoprawny javadoc
+* ilość spacji
+* umiejscowienie nawiasów okrągłych/kwadratowych
+* długość linii
+* konwencje dotyczące nazewnictwa
+
+### spotbugs-maven-plugin
+
+//TODO
 
 ### maven-enforcer-plugin
 Zapewnia kontrolę nad wersjami używanego oprogramowania - wtyczek, Mavena czy JDK. W ciele wtyczki definiowana jest minimalna wersja danego oprogramowania, np. 
