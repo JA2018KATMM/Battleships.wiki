@@ -34,7 +34,7 @@ Co to URL? Z czego się składa?
 * diagram sekwencji
 * diagram infrastruktury
 
-# DEMO No 3
+# DEMO No 2
 ### WAFFLE
 * Deployed i done nie powinno być przypisane do nikogo. 
 * Review powinno być przypisane do recenzenta. Jeśli masz nanieść jakieś poprawki recenzent przerzuca zadanie z powrotem na Ciebie. 
