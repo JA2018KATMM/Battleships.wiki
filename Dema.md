@@ -33,3 +33,27 @@ Co to URL? Z czego się składa?
 * jedna część dema po angielsku -> zainicjujmy ją
 * diagram sekwencji
 * diagram infrastruktury
+
+# DEMO No 3
+### WAFFLE
+* Deployed i done nie powinno być przypisane do nikogo. 
+* Review powinno być przypisane do recenzenta. Jeśli masz nanieść jakieś poprawki recenzent przerzuca zadanie z powrotem na Ciebie. 
+* Trzeba jakiś sposób oznaczyć priorytet zadań. 
+* W jaki sposób uniknąć powtarzania zadań, gdy następuje pull request i kolejne zadanie tworzy się automatycznie? 
+
+### BEZPIECZEŃSTWO
+W jaki sposób zadbać o bezpieczeństwo?
+W jaki sposób zweryfikować, czy skrót ściągniętego jara jest poprawny?
+
+### PYTANIA:
+* When you open a new socket what is required on the operating system side?
+* Połączenie między dwoma komputerami - jaką rolę w tym połączeniu spełniają gniazda?
+* GUI - fxml - adnotacje fxml. Czym są i co możemy je nałożyć? Dziedziczenie i adnotacje fxml.
+* W jaki sposób z fxmla powstaje widok?
+* stage vs scene vs window
+
+### ESTYMATY
+Zaznaczyć, co jest niedowiezione w czytelnej formie.
+Spoko, że mówimy otwarcie, czego nie dowieźliśmy. Nie musimy się tego wstydzić.
+
+
